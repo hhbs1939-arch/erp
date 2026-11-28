@@ -1,0 +1,14 @@
+{
+  "name": "salinka-erp-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix salinka-erp run dev",
+    "build": "npm --prefix salinka-erp run build",
+    "start": "npm --prefix salinka-erp run start",
+    "lint": "npm --prefix salinka-erp run lint",
+    "db:generate": "npm --prefix salinka-erp run db:generate",
+    "db:migrate": "npm --prefix salinka-erp run db:migrate",
+    "db:seed": "npm --prefix salinka-erp run db:seed"
+  }
+}
